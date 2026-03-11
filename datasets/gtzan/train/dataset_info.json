@@ -1,0 +1,70 @@
+{
+  "builder_name": "parquet",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "gtzan",
+  "dataset_size": 1322960581,
+  "description": "",
+  "download_checksums": {
+    "hf://datasets/sanchit-gandhi/gtzan@4bd857132cb0e731bef3ec68558e7acc0a85f144/data/train-00000-of-00003-abaaa5719027ce5c.parquet": {
+      "num_bytes": 440542424,
+      "checksum": null
+    },
+    "hf://datasets/sanchit-gandhi/gtzan@4bd857132cb0e731bef3ec68558e7acc0a85f144/data/train-00001-of-00003-40e2de07ad428882.parquet": {
+      "num_bytes": 429006925,
+      "checksum": null
+    },
+    "hf://datasets/sanchit-gandhi/gtzan@4bd857132cb0e731bef3ec68558e7acc0a85f144/data/train-00002-of-00003-6e2eb838540a06e5.parquet": {
+      "num_bytes": 435969877,
+      "checksum": null
+    }
+  },
+  "download_size": 1305519226,
+  "features": {
+    "file": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "audio": {
+      "sampling_rate": 32000,
+      "_type": "Audio"
+    },
+    "genre": {
+      "names": [
+        "blues",
+        "classical",
+        "country",
+        "disco",
+        "hiphop",
+        "jazz",
+        "metal",
+        "pop",
+        "reggae",
+        "rock"
+      ],
+      "_type": "ClassLabel"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 2628479807,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 1322960581,
+      "num_examples": 999,
+      "shard_lengths": [
+        433,
+        433,
+        133
+      ],
+      "dataset_name": "gtzan"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}

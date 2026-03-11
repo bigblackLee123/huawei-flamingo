@@ -1,0 +1,53 @@
+services:
+  openclaw-gateway:
+    build:
+      context: .
+      dockerfile: Dockerfile.openclaw
+    container_name: openclaw-gateway
+    restart: unless-stopped
+    user: node
+    working_dir: /app
+    entrypoint: ["docker-entrypoint.sh"]
+    command: ["node", "openclaw.mjs", "gateway", "--allow-unconfigured"]
+    ports:
+      - "18789:18789"
+      - "18800:18800"
+    volumes:
+      - openclaw_home:/home/node/.openclaw
+      - ./shared-data:/home/node/data:rw
+    environment:
+      - PLAYWRIGHT_BROWSERS_PATH=/home/node/.cache/ms-playwright
+      - NODE_VERSION=22.22.0
+      - YARN_VERSION=1.22.22
+      - OPENCLAW_PREFER_PNPM=1
+      - NODE_ENV=production
+    networks:
+      - music-pipeline
+
+  audio-sandbox:
+    build:
+      context: .
+      dockerfile: Dockerfile.audio-processing
+    container_name: audio-sandbox
+    working_dir: /workspace
+    command: ["tail", "-f", "/dev/null"]
+    ports:
+      - "5050:5000"
+    volumes:
+      - ./shared-data:/data
+      - ./scripts:/workspace/scripts
+      - ./datasets:/workspace/datasets:ro
+      - ./results:/workspace/results
+      - .:/workspace/project
+    environment:
+      - LANG=C.UTF-8
+      - PYTHON_VERSION=3.11.14
+    networks:
+      - music-pipeline
+
+networks:
+  music-pipeline:
+    driver: bridge
+
+volumes:
+  openclaw_home:

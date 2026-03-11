@@ -1,0 +1,18 @@
+{
+  "demo_url": "https://huggingface.co/spaces/nvidia/Music-Flamingo",
+  "gradio_iframe_src": "https://nvidia-music-flamingo.hf.space",
+  "framework": "Gradio",
+
+  "file_upload_button": "button[aria-label='将音频文件拖放到此处以上传']",
+  "file_input": "input[type='file']",
+  "file_input_accept": "audio/*",
+
+  "youtube_url_input": "textarea[placeholder='https://www.youtube.com/watch?v=...']",
+  "load_audio_button": "#component-9",
+
+  "prompt_input": "textarea[placeholder='Ask a question about the audio…']",
+  "submit_button": "#component-14",
+  "submit_button_text": "Generate Answer",
+
+  "result_textarea": "textarea[placeholder='Model answers will appear here with audio-informed insights…']"
+}
