@@ -1,0 +1,16 @@
+# 自定义 prompt 示例
+# 你可以复制这个文件，修改 custom_prompt 来测试任意 prompt
+name: custom_test
+description: 自定义 prompt 测试示例
+dataset: salami
+prompt_template: custom
+custom_prompt: >
+  Tell me about the musical structure of this piece,
+  focusing on repetition patterns and transitions between sections.
+max_samples: 3
+evaluator: manual
+metrics: []
+output_dir: results
+save_screenshots: true
+headless: false
+wait_timeout: 180

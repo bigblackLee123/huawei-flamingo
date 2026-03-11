@@ -1,0 +1,13 @@
+name: ballroom_bpm_basic
+description: Ballroom 数据集 BPM 和拍号测试
+dataset: ballroom
+prompt_template: ballroom_bpm_basic
+max_samples: 20
+evaluator: minimax
+metrics:
+  - bpm_accuracy
+  - time_signature_accuracy
+output_dir: results
+save_screenshots: true
+headless: false
+wait_timeout: 180

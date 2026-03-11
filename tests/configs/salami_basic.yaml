@@ -1,0 +1,14 @@
+name: salami_structure_basic
+description: SALAMI 数据集基础结构分析测试
+dataset: salami
+prompt_template: salami_structure_basic
+max_samples: 10
+evaluator: minimax
+metrics:
+  - section_detection
+  - section_order
+  - time_accuracy
+output_dir: results
+save_screenshots: true
+headless: false
+wait_timeout: 180

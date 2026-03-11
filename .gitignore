@@ -58,3 +58,6 @@ tests/pilot/screenshots/
 
 # Docker
 .dockerignore
+
+# 浏览器持久化数据
+.browser_profile/

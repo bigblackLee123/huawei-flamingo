@@ -1,0 +1,19 @@
+name: ballroom_waltz
+description: Ballroom 华尔兹专项测试 - 3/4 拍识别
+dataset: ballroom
+prompt_template: ballroom_bpm_detailed
+prompt_variables:
+  style: Waltz
+  expected_bpm: "80-90"
+sample_filter:
+  style: Waltz
+max_samples: 10
+evaluator: minimax
+metrics:
+  - bpm_accuracy
+  - time_signature_accuracy
+  - style_recognition
+output_dir: results
+save_screenshots: true
+headless: false
+wait_timeout: 180

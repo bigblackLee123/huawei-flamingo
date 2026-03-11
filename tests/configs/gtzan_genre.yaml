@@ -1,0 +1,15 @@
+name: gtzan_genre_basic
+description: GTZAN 流派分类基础测试
+dataset: gtzan
+prompt_template: gtzan_genre_basic
+max_samples: 100
+evaluator: rule_based
+metrics:
+  - accuracy
+  - precision
+  - recall
+  - f1
+output_dir: results
+save_screenshots: true
+headless: false
+wait_timeout: 180
